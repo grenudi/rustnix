@@ -3,7 +3,7 @@ name = "rust-boilerplate"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
-license = "MIT"
+license = "0BSD"
 # This is a placeholder name for a template - never meant to be a real crates.io package. Remove
 # this line once the crate is renamed for an actual project (see README's "Renaming for your
 # actual project"), the same way argenv-cli's own non-published binary crate does it. Without this,
